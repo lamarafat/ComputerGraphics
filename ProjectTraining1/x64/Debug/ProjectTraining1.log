@@ -1,1 +1,29 @@
-﻿  ProjectTraining1.vcxproj -> C:\Users\Tojan AboGhola\Documents\4rd '1'\GC\Lab\ProjectTraining1\x64\Debug\ProjectTraining1.exe
+﻿  ProjectTraining1.cpp
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(393,23): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(394,51): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(394,23): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(395,26): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(406,48): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(406,24): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(407,48): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(407,24): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(408,48): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(408,24): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(409,48): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(409,24): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(416,48): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(416,24): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(417,48): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(417,24): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(418,48): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(418,24): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(419,48): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(419,24): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(427,41): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(427,27): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(432,41): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(432,27): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(631,18): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(632,18): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\Lenovo\source\repos\ComputerGraphics\ProjectTraining1.cpp(656,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  ProjectTraining1.vcxproj -> C:\Users\Lenovo\Source\Repos\ComputerGraphics\x64\Debug\ProjectTraining1.exe
