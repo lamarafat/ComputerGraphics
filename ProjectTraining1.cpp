@@ -18,6 +18,7 @@ float cameraDistance = 20.0f;
 int lastMouseX = 0;
 int lastMouseY = 0;
 bool mouseDown = false;
+bool isDragging = false; // للتمييز بين الكليك والسحب
 
 // ألوان البسس 
 const float CAT_COLORS[10][3] = {
@@ -604,15 +605,18 @@ void keyboard(unsigned char key, int x, int y) {
 void mouse(int button, int state, int x, int y) {
     if (button == GLUT_LEFT_BUTTON) {
         if (state == GLUT_DOWN) {
-            if (!mouseDown) {
-                processPick(x, y);
-            }
             mouseDown = true;
+            isDragging = false; // نبدأ بفرض أنه كليك
             lastMouseX = x;
             lastMouseY = y;
         }
         else {
+            // عند رفع الزر، إذا ما كان في سحب، نعتبرها كليك
+            if (!isDragging) {
+                processPick(x, y);
+            }
             mouseDown = false;
+            isDragging = false;
         }
     }
 
@@ -631,16 +635,23 @@ void mouseMotion(int x, int y) {
         float dx = x - lastMouseX;
         float dy = y - lastMouseY;
 
-        if (abs(dx) > 5 || abs(dy) > 5) {
-            cameraAngleY += dx * 0.5f;
-            cameraAngleX += dy * 0.5f;
-
-            if (cameraAngleX > 89.0f) cameraAngleX = 89.0f;
-            if (cameraAngleX < -89.0f) cameraAngleX = -89.0f;
+        // إذا تحركت الماوس، نعتبرها سحب (dragging)
+        if (abs(dx) > 1 || abs(dy) > 1) {
+            isDragging = true;
         }
+
+        // تحديث زاوية الكاميرا بشكل سلس - بدون شرط المسافة!
+        cameraAngleY += dx * 0.3f;  // حساسية أقل شوية عشان يكون سلس
+        cameraAngleX += dy * 0.3f;
+
+        // تحديد الحدود للزاوية العمودية
+        if (cameraAngleX > 89.0f) cameraAngleX = 89.0f;
+        if (cameraAngleX < -89.0f) cameraAngleX = -89.0f;
 
         lastMouseX = x;
         lastMouseY = y;
+        
+        glutPostRedisplay(); // تحديث العرض فوراً
     }
 }
 
@@ -669,6 +680,7 @@ void initCats() {
         cats[i].phase = (float)i * 0.6f;
         cats[i].colorIndex = i;
         cats[i].isTall = false;
+        cats[i].isSeated = false;
     }
 
     // البسة الطويلة في النص
@@ -682,6 +694,7 @@ void initCats() {
     cats[10].phase = 5.0f;
     cats[10].colorIndex = 5; // لون سماوي
     cats[10].isTall = true;
+    cats[10].isSeated = false;
 }
 
 int main(int argc, char** argv) {
@@ -704,4 +717,3 @@ int main(int argc, char** argv) {
 
     glutMainLoop();
     return 0;
-}
