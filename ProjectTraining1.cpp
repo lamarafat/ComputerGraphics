@@ -1,4 +1,4 @@
-﻿// dancing_cat_3d.cpp
+// dancing_cat_3d.cpp
 // Compile with: g++ dancing_cat_3d.cpp -lGL -lGLU -lglut -o dancing_cat_3d
 
 #include <GL/glut.h>
